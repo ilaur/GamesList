@@ -1,0 +1,93 @@
+<button
+  id="btn<%= extra %>"
+  type="button"
+  class="btn btn-sm btn-primary"
+  data-bs-toggle="modal"
+  data-bs-target="#static<%= extra %>"
+>
+  <%= btnText %>
+</button>
+
+<div
+  class="modal fade"
+  id="static<%= extra %>"
+  data-bs-backdrop="static"
+  data-bs-keyboard="false"
+  tabindex="-1"
+  aria-labelledby="staticBackdropLabel"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">
+          <%= btnText %>
+        </h1>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <form method="POST" action="<%= endpoint %>">
+          <label for="title-form" class="form-label">Game Title</label>
+          <input
+            value="<%= title %>"
+            name="gameTitle"
+            type="text"
+            class="form-control"
+            id="title-form"
+            required
+          />
+          <label for="description-form" class="form-label"
+            >Game Description</label
+          >
+          <textarea
+            name="gameDesc"
+            class="form-control"
+            id="description-form"
+            rows="3"
+            required
+          >
+<%= description %></textarea
+          >
+          <label for="image-form" class="form-label">Image URL</label>
+          <input
+            value="<%= imageLink %>"
+            name="imageUrl"
+            type="text"
+            class="form-control"
+            id="image-form"
+          />
+          <label for="rating-form" class="form-label">Rating</label>
+          <input
+            value="<%= rating %>"
+            name="gameRating"
+            type="range"
+            class="form-range"
+            min="0"
+            max="10"
+            id="rating-form"
+          />
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button
+              type="submit"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+            >
+              Submit
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

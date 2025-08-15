@@ -1,0 +1,21 @@
+{
+  "name": "gameslist",
+  "version": "0.0.1",
+  "description": "Small project that describes games that I've played",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npm test"
+  },
+  "keywords": [],
+  "author": "Laurentiu-Ioan Iancso",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "bootstrap": "^5.3.7",
+    "dotenv": "^17.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  }
+}

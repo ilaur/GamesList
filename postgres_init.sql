@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS users (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(45) NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS games (
+  id SERIAL PRIMARY KEY,
+  title VARCHAR(100) NOT NULL UNIQUE,
+  date TIMESTAMP NOT NULL,
+  user_id INT REFERENCES users(id),
+  description TEXT NOT NULL,
+  image VARCHAR(255),
+  rating INT NOT NULL
+);
+
+INSERT INTO users (name) VALUES ('admin');
